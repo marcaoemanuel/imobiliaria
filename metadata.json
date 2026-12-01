@@ -1,0 +1,6 @@
+{
+  "name": "Casa Nobre Imóveis — Portfólio Imobiliário",
+  "description": "Website institucional e catálogo de imóveis fictícios da Casa Nobre Imóveis em Português do Brasil (versão demonstrativa).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
